@@ -5,9 +5,9 @@ A log of GitHub achievements, earned one merged pull request at a time.
 ## Earned
 
 - Quickdraw
+- Pull Shark
+- YOLO
 
 ## Progress
 
-- Pull Shark: in progress
-- YOLO: in progress
-- Open Sourcerer: in progress
+- Open Sourcerer: criteria still gated by GitHub, watching
